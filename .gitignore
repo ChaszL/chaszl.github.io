@@ -1,0 +1,20 @@
+# Local planning notes
+PLAN.md
+
+# Private documents (never publish)
+*transcript*
+
+# Secrets
+.env
+.env.*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies / logs
+node_modules/
+*.log
