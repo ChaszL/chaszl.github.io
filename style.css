@@ -113,6 +113,10 @@ p { margin: 0; max-width: 66ch; }
 .project img { width: 100%; border-radius: 8px; }
 .project .actions { margin-top: auto; padding-top: 6px; }
 .tech { color: var(--soft); font-size: 0.95rem; }
+/* Microsoft makes this badge 104px tall; half size matches the buttons */
+ms-store-badge { zoom: 0.5; }
+ms-store-badge:not(:defined) { zoom: 1; }
+.project .actions { align-items: center; }
 .soon { display: inline-flex; align-items: center; min-height: 46px; padding: 8px 20px; border: 2px dashed var(--yellow); border-radius: 8px; color: var(--yellow); font-weight: 700; }
 .wrap.roomy { max-width: none; padding-inline: clamp(18px, 3vw, 64px); }
 .duo, .trio { display: grid; gap: 28px; margin-top: 24px; }

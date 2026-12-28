@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..800&display=swap" rel="stylesheet">
     <link href="style.css" rel="stylesheet">
+    <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
 </head>
 <body>
 
@@ -28,18 +29,18 @@
         <section class="band">
             <div class="wrap roomy">
                 <h1 class="center">Projects</h1>
-                <h2 class="center">Coming to the Microsoft Store</h2>
+                <h2 class="center">Microsoft Store</h2>
                 <div class="duo">
                     <article class="project" id="paradise">
                         <img src="images/paradiselauncher.jpg" alt="Paradise Launcher showing storage, CPU, RAM and GPU usage above a library of game covers">
                         <h3>Paradise Game Launcher</h3>
-                        <p>A Windows desktop app that scans for installed games, fetches banner artwork, and monitors hardware usage. It brings together games from Steam, Epic Games, Microsoft Store/Xbox, and GOG, with customizable themes and layouts.</p>
-                        <p class="tech">C#, WinUI 3, .NET 8, SteamDB</p>
+                        <p>A Windows desktop app that scans for installed games, fetches banner artwork, and monitors hardware usage. It brings together games from Steam, Epic Games, GOG, Ubisoft Connect, and Microsoft Store/Xbox, with customizable themes and layouts.</p>
+                        <p class="tech">C#, WinUI 3, .NET 8, SteamGridDB</p>
                         <div class="actions">
-                            <span class="soon">Store page coming soon</span>
-                            <!-- When the app is live: delete the "coming soon" line above, add the URL, then remove these comment marks
-                            <a class="btn main" href="STORE_URL" target="_blank" rel="noopener">Get it from the store</a>
-                            -->
+                            <!-- Microsoft Store badge. The link inside only shows if the badge script can't load. -->
+                            <ms-store-badge productid="9nk346gx9ngl" productname="Paradise Game Launcher" window-mode="direct" theme="dark" size="large" language="en-us" animation="on">
+                                <a class="btn main" href="https://apps.microsoft.com/detail/9nk346gx9ngl?hl=en-US&amp;gl=US" target="_blank" rel="noopener">Get it from Microsoft</a>
+                            </ms-store-badge>
                             <a class="btn" href="https://github.com/ChaszL/Paradise_Game_Launcher" target="_blank" rel="noopener" aria-label="Paradise Game Launcher on GitHub">View on GitHub</a>
                         </div>
                     </article>
